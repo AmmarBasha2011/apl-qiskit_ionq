@@ -1,20 +1,20 @@
 {
-  "name": "qiskit_ionq",
-  "package": "qiskit-ionq",
-  "version": "1.0.0",
-  "title": "مكتبة qiskit_ionq — مكتبة qiskit_ionq للغة APL للغة APL",
-  "description": "مكتبة qiskit_ionq للغة APL. كلمات عربية للغة APL تلف حزمة qiskit_ionq.",
-  "entry": "qiskit_ionq_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "qiskit-ionq"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "qiskit_ionq"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-qiskit_ionq"
+ "name": "qiskit_ionq",
+ "package": "qiskit-ionq",
+ "version": "1.0.0",
+ "title": "مكتبة qiskit_ionq للغة APL",
+ "description": "مكتبة qiskit_ionq للغة APL. كلمات عربية للغة APL تلف حزمة qiskit_ionq.",
+ "entry": "qiskit_ionq_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "qiskit-ionq"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "qiskit_ionq"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-qiskit_ionq"
 }
